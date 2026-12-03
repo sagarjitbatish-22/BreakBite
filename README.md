@@ -43,3 +43,7 @@ React 19, Tailwind CSS 4, Lucide icons (through `react-icons/lu`), esbuild. Char
 ## Next step: a shared backend
 
 To sync real phones, create a Supabase `orders` table matching the order object in `src/lib/orders.js`, replace the read and write calls in `src/lib/store.js`, subscribe to realtime changes, and add authentication with row-level security.
+
+##Team Member
+1. Sagarjit Singh Batish
+2. Paras Garg
