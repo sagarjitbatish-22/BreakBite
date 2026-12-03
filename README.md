@@ -1,7 +1,7 @@
 # BreakBite
 
 **Your Break. Your Food. Right on Time.**
-A campus food pre-ordering prototype with a student app and a vendor dashboard. It is a student competition project and is not affiliated with or integrated with any food delivery company.
+A campus food pre-ordering prototype with a student app and a vendor dashboard. It is a student competition project and is not affiliated with or integrated with any food delivery company. 
 
 ## Run it
 
