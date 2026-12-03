@@ -47,3 +47,4 @@ To sync real phones, create a Supabase `orders` table matching the order object 
 ##Team Member
 1. Sagarjit Singh Batish
 2. Paras Garg
+3. Chirag
