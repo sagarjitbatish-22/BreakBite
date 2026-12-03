@@ -1,0 +1,13 @@
+{
+  "name": "breakbite",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Campus food pre-ordering prototype (local demo)",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": { "react": "19.2.8", "react-dom": "19.2.8", "react-icons": "5.7.0" },
+  "devDependencies": { "esbuild": "0.28.2", "tailwindcss": "4.3.3" }
+}
